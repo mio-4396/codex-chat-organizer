@@ -1,0 +1,24 @@
+# 使用者生成的本地配置与项目指令
+/AGENTS.md
+/AGENTS.override.md
+**/*.local.json
+**/*.local.md
+.local/
+.codex/
+.env
+.env.*
+node_modules/
+coverage/
+.DS_Store
+*.log
+*.jsonl
+*.jsonl.zst
+*.sqlite*
+*.db
+*.bak
+*.zip
+auth.json
+config.toml
+session_index*
+*.key
+*.pem

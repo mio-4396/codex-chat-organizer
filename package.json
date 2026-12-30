@@ -1,0 +1,23 @@
+{
+  "name": "codex-chat-organizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "为 Codex 桌面端生成本地项目归类、会话短标题和分叉继承规则。",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": "./src/index.mjs",
+  "bin": {
+    "codex-chat-organizer": "./bin/organize.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs",
+    "check": "node --test && node examples/demo.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mio-4396/codex-chat-organizer.git"
+  }
+}
